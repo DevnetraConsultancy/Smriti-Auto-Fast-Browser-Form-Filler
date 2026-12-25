@@ -1,64 +1,83 @@
-<p align="center">
-  <img src="icons/icon128.png" width="96" height="96" alt="Smriti logo">
-</p>
+<div align="center">
 
-<h1 align="center">Smriti</h1>
+<img src="icons/icon128.png" width="88" height="88" alt="Smriti logo">
 
-<p align="center">
-  <strong>स्मृति · "memory"</strong><br>
-  The private form filler that remembers you, and tells no one else.
-</p>
+# Smriti
 
-<p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.3.0-1f3a8a?style=for-the-badge">
-  <img alt="Chrome" src="https://img.shields.io/badge/Chrome-111%2B-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white">
-  <img alt="Manifest V3" src="https://img.shields.io/badge/Manifest-V3-0f9d58?style=for-the-badge">
-  <img alt="AES-256" src="https://img.shields.io/badge/AES--256--GCM-encrypted-c9a24b?style=for-the-badge&logo=letsencrypt&logoColor=white">
-  <img alt="No network" src="https://img.shields.io/badge/network-none-e11d48?style=for-the-badge">
-  <img alt="Tracking" src="https://img.shields.io/badge/tracking-zero-7c3aed?style=for-the-badge">
-</p>
+**The private form filler that remembers you, and tells no one else.**
 
-<p align="center">
-  <img alt="Built by Devnetra Consultancy" src="https://img.shields.io/badge/Built%20by-Devnetra%20Consultancy-0b1b44?style=flat-square&labelColor=c9a24b">
-  <img alt="Works with Edge and Brave" src="https://img.shields.io/badge/also%20on-Edge%20%C2%B7%20Brave-555?style=flat-square">
-  <img alt="License" src="https://img.shields.io/badge/license-proprietary-lightgrey?style=flat-square">
-</p>
+<sub>स्मृति · *“memory”*</sub>
 
-<p align="center">
-  <img src="docs/screenshots/hero.png" alt="Smriti filling a job application in one click" width="900">
-</p>
+<br>
 
----
+<a href="https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/archive/refs/heads/main.zip"><img src="docs/button.svg" alt="Download Smriti" height="48"></a>
 
-## Stop retyping the same details
+![version](https://img.shields.io/badge/version-2.3.0-1f3a8a?style=flat-square)
+![Manifest](https://img.shields.io/badge/Manifest-V3-1f3a8a?style=flat-square&logo=googlechrome&logoColor=white)
+![Chrome](https://img.shields.io/badge/Chrome-111%2B-1f3a8a?style=flat-square)
+![vault](https://img.shields.io/badge/vault-AES--256--GCM-c9a24b?style=flat-square)
+![network requests](https://img.shields.io/badge/network%20requests-0-1f3a8a?style=flat-square)
+![license](https://img.shields.io/badge/license-proprietary-555?style=flat-square)
+[![Stars](https://img.shields.io/github/stars/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler?style=flat-square&color=c9a24b)](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/stargazers)
 
-Name, email, phone, address, employer. Every form asks again.
+[**Download**](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/archive/refs/heads/main.zip) &nbsp;·&nbsp;
+[Features](#features) &nbsp;·&nbsp;
+[Safety](#built-to-say-no) &nbsp;·&nbsp;
+[Install](#install) &nbsp;·&nbsp;
+[Privacy](#privacy) &nbsp;·&nbsp;
+[FAQ](#faq)
 
-**Smriti fills the whole page in one click** from profiles stored only on your computer, locked with your own password.
-Nothing is uploaded, synced or shared.
+<br>
 
-> **Example:** open a job application, press **Alt+Shift+F**. In the screenshot above, 14 fields were filled in one click.
+<img src="docs/screenshots/hero.png" alt="Smriti filling a job application in one click" width="100%">
 
-## What you get
+</div>
+
+<br>
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/zap.svg"><img src="docs/icons/light/zap.svg" width="20" height="20" align="absmiddle" alt=""></picture> One Click
+Press **Alt+Shift+F** and the whole form is filled. In the picture above, 14 fields took one click.
+
+</td>
+<td width="33%" valign="top">
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/shield-check.svg"><img src="docs/icons/light/shield-check.svg" width="20" height="20" align="absmiddle" alt=""></picture> Private
+Profiles stay on your computer, locked with your own password. Nothing is uploaded, synced or shared.
+
+</td>
+<td width="33%" valign="top">
+
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/scan-text.svg"><img src="docs/icons/light/scan-text.svg" width="20" height="20" align="absmiddle" alt=""></picture> Reads Real Forms
+Labels, placeholders and hints, in React, Vue and Angular pages, dropdowns and date pickers.
+
+</td>
+</tr>
+</table>
+
+## Features
 
 | | Feature | What it means |
 | --- | --- | --- |
-| ⚡ | **One click or shortcut** | **Fill this page** or **Alt+Shift+F**. |
-| 🧠 | **Reads real forms** | Labels, placeholders, autocomplete hints. Works with React, Vue, Angular, dropdowns, date pickers, shadow DOM. |
-| 👥 | **Up to 20 profiles** | Personal, Work, Family. Switch in one tap. |
-| 🎯 | **Custom rules** | Teach it odd fields. *Example: "notice period" → "30 days".* |
-| 🔐 | **AES-256-GCM** | Key derived with 600,000 PBKDF2 rounds from your password. |
-| ⏱️ | **Auto-lock** | After 5, 15 or 60 minutes, on Chrome close, or after every fill. |
-| 🗝️ | **Recovery key** | Forgot your password? The key gets you back in. |
-| 💾 | **Encrypted backups** | `.smriti` files, readable only with your password. |
-| 🌗 | **Light and dark** | Passport-inspired design. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/zap.svg"><img src="docs/icons/light/zap.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **One click or shortcut** | **Fill this page** or **Alt+Shift+F**. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/scan-text.svg"><img src="docs/icons/light/scan-text.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Reads real forms** | Labels, placeholders, autocomplete hints. Works with React, Vue, Angular, dropdowns, date pickers, shadow DOM. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/users.svg"><img src="docs/icons/light/users.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Up to 20 profiles** | Personal, Work, Family. Switch in one tap. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/target.svg"><img src="docs/icons/light/target.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Custom rules** | Teach it odd fields. *Example: "notice period" → "30 days".* |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/shield-check.svg"><img src="docs/icons/light/shield-check.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **AES-256-GCM** | Key derived with 600,000 PBKDF2 rounds from your password. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/timer.svg"><img src="docs/icons/light/timer.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Auto-lock** | After 5, 15 or 60 minutes, on Chrome close, or after every fill. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/key-round.svg"><img src="docs/icons/light/key-round.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Recovery key** | Forgot your password? The key gets you back in. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/hard-drive.svg"><img src="docs/icons/light/hard-drive.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Encrypted backups** | `.smriti` files, readable only with your password. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/sun-moon.svg"><img src="docs/icons/light/sun-moon.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Light and dark** | Passport-inspired design. |
 
 <p align="center">
   <img src="docs/screenshots/profiles.png" alt="Profile editor" width="49%">
   <img src="docs/screenshots/profiles-dark.png" alt="Profile editor in dark mode" width="49%">
 </p>
 
-## Built to say no
+## Built to Say No
 
 | Smriti never... | Why |
 | --- | --- |
@@ -68,9 +87,9 @@ Nothing is uploaded, synced or shared.
 | fills `http://` pages (default) | Typed data can be read in transit. |
 | overwrites your existing text (default) | Opt in from Settings. |
 
-In the demo run, the **Create password** field was left empty on purpose.
+In the picture at the top, the **Create password** field was left empty on purpose.
 
-## Private by design
+## Privacy
 
 - Runs **only** when you click, and **only** on the tab in front of you.
 - No "read all websites" or browsing-history permission. Only `storage`, `activeTab`, `scripting`, `alarms`.
@@ -81,9 +100,9 @@ In the demo run, the **Create password** field was left empty on purpose.
   <img src="docs/screenshots/settings.png" alt="Settings and backup" width="80%">
 </p>
 
-## Install in 1 minute
+## Install
 
-1. Click **Code → Download ZIP** on this page, then unzip it.
+1. [Download the ZIP](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/archive/refs/heads/main.zip) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
 3. Click **Load unpacked** and select the unzipped folder (the one containing `manifest.json`).
 4. Pin Smriti from the puzzle-piece menu.
@@ -91,6 +110,7 @@ In the demo run, the **Create password** field was left empty on purpose.
 
 Then open any form and click **Fill this page**.
 
+> [!TIP]
 > Keep the folder in place after loading. Chrome runs the extension from it.
 
 <p align="center">
@@ -99,45 +119,27 @@ Then open any form and click **Fill this page**.
 
 ## FAQ
 
-**I forgot my password.** Use your recovery key on the unlock screen. If you lose both, nobody can decrypt your data, including us.
-
-**Can websites read my profiles?** No. A page only sees the fields Smriti fills, as if you typed them.
-
-**Does it work offline?** Yes. It never goes online.
-
-**Which browsers?** Chrome 111+, and Chromium browsers such as Edge and Brave.
-
-## About Devnetra Consultancy
-
-<table>
-  <tr>
-    <td width="170" align="center" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="docs/brand/devnetra-logo-white-text.svg">
-        <img src="docs/brand/devnetra-logo-dark-text.svg" alt="Devnetra Consultancy" width="140">
-      </picture>
-    </td>
-    <td valign="middle">
-      <strong>Devnetra Consultancy</strong> designs and builds thoughtful, privacy-first software.<br>
-      Smriti is our answer to a simple question: why should a form filler need your data on someone else's server?<br><br>
-      🎯 <strong>Focus:</strong> privacy-first tools that work offline and ask for nothing<br>
-      🛡️ <strong>Promise:</strong> no account, no tracking, no network access<br>
-      📧 <strong>Contact:</strong> <a href="mailto:devnetraconsultancy@gmail.com">devnetraconsultancy@gmail.com</a> for support, feedback, partnerships or licensing
-    </td>
-  </tr>
-</table>
-
-If Smriti saves you time, tell a friend who fills in a lot of forms.
-
-## License
-
-Copyright © 2026 Devnetra Consultancy. All rights reserved. Proprietary software, see [LICENSE.txt](LICENSE.txt).
-Copying, modifying or redistributing any part without written permission is prohibited.
-
----
+<details>
+<summary><b>I forgot my password. What now?</b></summary>
+<br>Use your recovery key on the unlock screen. If you lose both, nobody can decrypt your data, including us.
+</details>
 
 <details>
-<summary><strong>For developers</strong></summary>
+<summary><b>Can websites read my profiles?</b></summary>
+<br>No. A page only sees the fields Smriti fills, as if you typed them.
+</details>
+
+<details>
+<summary><b>Does it work offline?</b></summary>
+<br>Yes. It never goes online.
+</details>
+
+<details>
+<summary><b>Which browsers does it work in?</b></summary>
+<br>Chrome 111 or later, and Chromium browsers such as Edge and Brave.
+</details>
+
+## For Developers
 
 | File | Purpose |
 | --- | --- |
@@ -152,4 +154,96 @@ Copying, modifying or redistributing any part without written permission is proh
 
 No build step. Load the folder unpacked.
 
-</details>
+## About
+
+<table>
+  <tr>
+    <td width="170" align="center" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="docs/brand/devnetra-logo-white-text.svg">
+        <img src="docs/brand/devnetra-logo-dark-text.svg" alt="Devnetra Consultancy" width="140">
+      </picture>
+    </td>
+    <td valign="middle">
+      <strong>Devnetra Consultancy</strong> designs and builds thoughtful, privacy-first software.<br>
+      Smriti answers a simple question: why should a form filler need your data on someone else’s server?<br><br>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/mail.svg"><img src="docs/icons/light/mail.svg" width="16" height="16" align="absmiddle" alt=""></picture> <a href="mailto:devnetraconsultancy@gmail.com">devnetraconsultancy@gmail.com</a> · support, feedback and partnerships
+    </td>
+  </tr>
+</table>
+
+### More from Devnetra
+
+<table>
+<tr><th colspan="3" align="left"><br>Browser Extensions</th></tr>
+<tr>
+<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Kshan"><img src="docs/logos/kshan.png" width="36" height="36" alt="Kshan logo"></a></td>
+<td width="190"><a href="https://github.com/DevnetraConsultancy/Kshan"><b>Kshan</b></a></td>
+<td width="584">Screenshots of any area or a whole page, in one click</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/Sutra-Fast-Bookmark-Manager"><img src="docs/logos/sutra.png" width="36" height="36" alt="Sutra logo"></a></td>
+<td width="190"><a href="https://github.com/DevnetraConsultancy/Sutra-Fast-Bookmark-Manager"><b>Sutra</b></a></td>
+<td width="584">A fast, private new tab with your bookmarks in groups</td>
+</tr>
+<tr><th colspan="3" align="left"><br>Windows Software</th></tr>
+<tr>
+<td width="64" align="center"><a href="https://github.com/DevnetraConsultancy/NDM-Nee-Download-Manager"><img src="docs/logos/ndm.png" width="36" height="36" alt="NDM logo"></a></td>
+<td width="190"><a href="https://github.com/DevnetraConsultancy/NDM-Nee-Download-Manager"><b>NDM</b></a></td>
+<td width="584">A download manager with parallel connections, video and torrents</td>
+</tr>
+<tr><th colspan="3" align="left"><br>Learning and Exams</th></tr>
+<tr>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/geography/"><img src="docs/logos/geoonline.png" width="36" height="36" alt="GeoOnline logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/geography/"><b>GeoOnline</b></a></td>
+<td width="584">A map atlas and quiz for UPSC</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/polity"><img src="docs/logos/polity.png" width="36" height="36" alt="Polity Master logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/polity"><b>Polity&nbsp;Master</b></a></td>
+<td width="584">The whole Indian Polity syllabus, in Bengali</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/math"><img src="docs/logos/math.png" width="36" height="36" alt="Math Champion logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/math"><b>Math&nbsp;Champion</b></a></td>
+<td width="584">Quantitative aptitude for SSC, with every step shown</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/reasoning"><img src="docs/logos/reasoning.png" width="36" height="36" alt="Reasoning Master logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/reasoning"><b>Reasoning&nbsp;Master</b></a></td>
+<td width="584">Verbal and non-verbal reasoning, in Bengali</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://devnetra-study.pages.dev/static-gk"><img src="docs/logos/sgk.png" width="36" height="36" alt="Static GK logo"></a></td>
+<td width="190"><a href="https://devnetra-study.pages.dev/static-gk"><b>Static&nbsp;GK</b></a></td>
+<td width="584">Static GK to learn, revise and quiz, in Bengali</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://neeline.vercel.app"><img src="docs/logos/neeline.png" width="36" height="36" alt="NeeLine logo"></a></td>
+<td width="190"><a href="https://neeline.vercel.app"><b>NeeLine</b></a></td>
+<td width="584">All of history on one number line</td>
+</tr>
+<tr><th colspan="3" align="left"><br>Daily Life</th></tr>
+<tr>
+<td width="64" align="center"><a href="https://godwatch-theta.vercel.app"><img src="docs/logos/godwatch.png" width="36" height="36" alt="GodWatch logo"></a></td>
+<td width="190"><a href="https://godwatch-theta.vercel.app"><b>GodWatch</b></a></td>
+<td width="584">A daily habit tracker with streaks and analytics</td>
+</tr>
+<tr>
+<td width="64" align="center"><a href="https://familyvista.vercel.app"><img src="docs/logos/familyvista.png" width="36" height="36" alt="FamilyVista logo"></a></td>
+<td width="190"><a href="https://familyvista.vercel.app"><b>FamilyVista</b></a></td>
+<td width="584">Private family photo albums, shared by email</td>
+</tr>
+</table>
+
+See them all at [devnetra.vercel.app](https://devnetra.vercel.app).
+
+<div align="center">
+
+<br>
+
+If Smriti saves you time, star the repository and tell a friend who fills in a lot of forms.
+
+<sub>© 2026 Devnetra Consultancy · All rights reserved · Proprietary software, see <a href="LICENSE.txt">LICENSE.txt</a> · Icons by <a href="https://lucide.dev">Lucide</a>, under the <a href="docs/icons/LICENSE.txt">ISC License</a></sub>
+
+</div>
