@@ -1,4 +1,4 @@
-/*! Smriti: Private Form Filler. Copyright (c) 2026 Devnetra Consultancy (devnetraconsultancy@gmail.com). All rights reserved. Proprietary software: copying, modifying or redistributing any part without written permission is prohibited. See LICENSE. */
+/*! Smriti: Private Form Filler. Copyright (c) 2026 Devnetra Consultancy (https://devnetra.in/connect?product=Smriti). All rights reserved. Proprietary software: copying, modifying or redistributing any part without written permission is prohibited. See LICENSE. */
 /*
  * Encrypted profile vault, built only on the browser's WebCrypto.
  * Profiles are sealed with AES-256-GCM under a random data key. That key is stored twice, wrapped by a key derived

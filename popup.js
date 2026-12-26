@@ -1,4 +1,4 @@
-/*! Smriti: Private Form Filler. Copyright (c) 2026 Devnetra Consultancy (devnetraconsultancy@gmail.com). All rights reserved. Proprietary software: copying, modifying or redistributing any part without written permission is prohibited. See LICENSE. */
+/*! Smriti: Private Form Filler. Copyright (c) 2026 Devnetra Consultancy (https://devnetra.in/connect?product=Smriti). All rights reserved. Proprietary software: copying, modifying or redistributing any part without written permission is prohibited. See LICENSE. */
 (async function () {
   const { el, icon, monogram, summary, plural } = FFUI;
   const $ = (id) => document.getElementById(id);

@@ -1,4 +1,4 @@
-/*! Smriti: Private Form Filler. Copyright (c) 2026 Devnetra Consultancy (devnetraconsultancy@gmail.com). All rights reserved. Proprietary software: copying, modifying or redistributing any part without written permission is prohibited. See LICENSE. */
+/*! Smriti: Private Form Filler. Copyright (c) 2026 Devnetra Consultancy (https://devnetra.in/connect?product=Smriti). All rights reserved. Proprietary software: copying, modifying or redistributing any part without written permission is prohibited. See LICENSE. */
 /*
  * Minimal, dependency-free .xlsx reader, kept only to import unencrypted exports from earlier versions.
  * Handles files written by Form Filler 1.x/2.0 and files re-saved by Excel, LibreOffice or Google Sheets.
