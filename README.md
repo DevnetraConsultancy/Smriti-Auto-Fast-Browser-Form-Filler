@@ -10,9 +10,9 @@
 
 <br>
 
-<a href="https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.1.zip"><img src="docs/button.svg" alt="Download Smriti" height="48"></a>
+<a href="https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.2.zip"><img src="docs/button.svg" alt="Download Smriti" height="48"></a>
 
-![version](https://img.shields.io/badge/version-2.4.1-1f3a8a?style=flat-square)
+![version](https://img.shields.io/badge/version-2.4.2-1f3a8a?style=flat-square)
 ![Manifest](https://img.shields.io/badge/Manifest-V3-1f3a8a?style=flat-square&logo=googlechrome&logoColor=white)
 ![Chrome](https://img.shields.io/badge/Chrome-111%2B-1f3a8a?style=flat-square)
 ![vault](https://img.shields.io/badge/vault-AES--256--GCM-c9a24b?style=flat-square)
@@ -20,7 +20,7 @@
 ![license](https://img.shields.io/badge/license-proprietary-555?style=flat-square)
 [![Stars](https://img.shields.io/github/stars/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler?style=flat-square&color=c9a24b)](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/stargazers)
 
-[**Download**](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.1.zip) &nbsp;·&nbsp;
+[**Download**](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.2.zip) &nbsp;·&nbsp;
 [Features](#features) &nbsp;·&nbsp;
 [Safety](#built-to-say-no) &nbsp;·&nbsp;
 [Install](#install) &nbsp;·&nbsp;
@@ -85,6 +85,7 @@ Labels, placeholders and hints, in React, Vue and Angular pages, dropdowns and d
 | fills hidden, transparent, tiny or off-screen fields | Those are bot traps. |
 | ticks checkboxes or radio buttons | It can't accept terms for you. |
 | fills `http://` pages (default) | Typed data can be read in transit. |
+| fills in someone else's details with yours, such as a nominee or an emergency contact | A custom rule can fill those. |
 | overwrites your existing text (default) | Opt in from Settings. |
 
 In the picture at the top, the **Create password** field was left empty on purpose.
@@ -102,7 +103,7 @@ In the picture at the top, the **Create password** field was left empty on purpo
 
 ## Install
 
-1. [Download the ZIP](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.1.zip) and unzip it.
+1. [Download the ZIP](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.2.zip) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
 3. Click **Load unpacked** and select the unzipped `Smriti` folder.
 4. Pin Smriti from the puzzle-piece menu.
@@ -121,10 +122,10 @@ Then open any form and click **Fill This Page**.
 
 | File | SHA-256 |
 | --- | --- |
-| `Smriti-v2.4.1.zip` | `15ae7895c69d561903567352e9059f0c56b6db42358d99da6f2714007a7977a4` |
+| `Smriti-v2.4.2.zip` | `cd8ab0e68479a413089d2884ee8bdf991b4286f9ba73bde58e10e9ebf40a5195` |
 
 ```powershell
-Get-FileHash .\Smriti-v2.4.1.zip
+Get-FileHash .\Smriti-v2.4.2.zip
 ```
 
 ## FAQ
