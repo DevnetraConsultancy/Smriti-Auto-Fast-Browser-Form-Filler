@@ -3,12 +3,12 @@
   "name": "Smriti: Private Form Filler",
   "short_name": "Smriti",
   "author": { "email": "devnetraconsultancy@gmail.com" },
-  "version": "2.3.0",
+  "version": "2.4.0",
   "description": "Fills forms from password-encrypted profiles stored only on this device. Runs only when you ask. No network access.",
   "minimum_chrome_version": "111",
   "permissions": ["storage", "activeTab", "scripting", "alarms"],
   "action": {
-    "default_title": "Fill this page",
+    "default_title": "Fill This Page",
     "default_popup": "popup.html",
     "default_icon": {
       "16": "icons/icon16.png",

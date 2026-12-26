@@ -6,6 +6,7 @@
   let state = null;
 
   $('seal').prepend(icon('lock'));
+  $('edit').prepend(icon('pen'));
 
   function renderIdentity() {
     const p = state.profiles.find((x) => x.id === sel.value) || state.profiles[0];
@@ -86,7 +87,7 @@
       const site = $('site');
       site.classList.toggle('insecure', !secure);
       site.append(icon(secure ? 'lock' : 'warn'), el('span', { className: 'host', textContent: u.hostname }));
-      if (!secure) site.append(el('span', { className: 'site-note', textContent: 'Not encrypted' }));
+      if (!secure) site.append(el('span', { className: 'site-note', textContent: 'Not Encrypted' }));
       site.hidden = false;
     }
   } catch (e) { /* no URL to show on this page */ }
@@ -108,7 +109,7 @@
       const r = await FF.fillTab(tab.id, sel.value);
       if (r.locked) { await boot(); return; }
       if (r.error) out.appendChild(box('bad', r.error));
-      else if (r.empty) out.appendChild(box('bad', '"' + r.profile + '" has no details yet. Open Edit profiles to add some.'));
+      else if (r.empty) out.appendChild(box('bad', '"' + r.profile + '" has no details yet. Open Edit Profiles to add some.'));
       else if (r.blocked === 'insecure') out.appendChild(box('bad', 'Blocked: this page uses http://, so anything typed could be read in transit. You can change this in Settings.'));
       else {
         const msg = r.filled ? 'Filled ' + plural(r.filled, 'field') + '.' : 'No matching empty fields found.';
@@ -121,7 +122,7 @@
         }
         if (r.missed && r.missed.length) {
           out.appendChild(el('details', { className: 'missed' },
-            el('summary', { textContent: 'Not filled (' + r.missed.length + ')' }),
+            el('summary', { textContent: 'Not Filled (' + r.missed.length + ')' }),
             el('ul', {}, ...r.missed.map((m) => el('li', {}, el('strong', { textContent: m.label }), el('span', { textContent: m.reason }))))));
         }
       }

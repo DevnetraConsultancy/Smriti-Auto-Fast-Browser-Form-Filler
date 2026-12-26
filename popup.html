@@ -15,7 +15,7 @@
     <div class="pass-who">
       <span class="monogram" id="monogram" aria-hidden="true"></span>
       <div class="pass-pick">
-        <label for="profile" id="pickLabel">Fill as</label>
+        <label for="profile" id="pickLabel">Fill As</label>
         <select id="profile"></select>
         <p id="summary"></p>
       </div>
@@ -30,22 +30,23 @@
         <button class="btn primary" id="unlockBtn" type="submit">Unlock</button>
       </div>
       <p class="form-error" id="pwError" role="alert"></p>
-      <a href="#" id="forgot" class="quiet-link">Forgot password?</a>
+      <button id="forgot" class="text-btn" type="button">Forgot Password?</button>
     </form>
     <div id="setup" class="setup-note" hidden>
       <p>Set a password to encrypt your profiles before filling.</p>
-      <button id="setupBtn" class="btn primary fill" type="button">Set up encryption</button>
+      <button id="setupBtn" class="btn primary fill" type="button">Set Up Encryption</button>
     </div>
-    <button id="fill" class="btn primary fill" type="button" hidden>Fill this page</button>
+    <button id="fill" class="btn primary fill" type="button" hidden>Fill This Page</button>
     <div id="result" role="status" aria-live="polite"></div>
   </main>
   <footer class="foot">
-    <a href="#" id="edit">Edit profiles</a>
+    <button id="edit" class="btn soft" type="button">Edit Profiles</button>
     <span class="foot-right">
-      <button id="lock" class="link-btn" type="button" hidden>Lock</button>
+      <button id="lock" class="text-btn" type="button" hidden>Lock</button>
       <span id="shortcut"></span>
     </span>
   </footer>
+  <p class="copyright">© 2026 Devnetra Consultancy</p>
   <script src="filler.js"></script>
   <script src="vault.js"></script>
   <script src="shared.js"></script>

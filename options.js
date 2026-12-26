@@ -153,18 +153,18 @@
   }
 
   async function showSetup(legacy) {
-    const a = pwField('Password', 'new-password'), b = pwField('Confirm password', 'new-password');
-    const go = el('button', { type: 'submit', className: 'btn primary', textContent: 'Encrypt and continue' });
+    const a = pwField('Password', 'new-password'), b = pwField('Confirm Password', 'new-password');
+    const go = el('button', { type: 'submit', className: 'btn primary', textContent: 'Encrypt And Continue' });
     const { form, err } = formOf(go, async () => {
       if (a.input.value !== b.input.value) throw new Error('The passwords do not match.');
       FFVault.checkPassword(a.input.value);
       go.textContent = 'Encrypting';
       const initial = legacy ? await FF.legacyState() : FF.defaultState();
       try { showRecoveryKey(await FFVault.setup(a.input.value, initial), true); }
-      finally { go.textContent = 'Encrypt and continue'; a.input.value = ''; b.input.value = ''; }
+      finally { go.textContent = 'Encrypt And Continue'; a.input.value = ''; b.input.value = ''; }
     });
     form.append(a.node, b.node, el('small', { className: 'muted', textContent: 'At least 8 characters. A phrase of four or more random words is easy to remember and hard to guess.' }), err, el('div', { className: 'bar flush' }, go));
-    gate('Protect your profiles with a password',
+    gate('Protect Your Profiles With A Password',
       (legacy ? 'Your existing profiles will be encrypted and the unencrypted copy removed. ' : '') +
       'Your details are encrypted with AES-256 using this password. It never leaves this device, and nobody can reset it for you.', form);
   }
@@ -178,17 +178,17 @@
       try { await navigator.clipboard.writeText(code); toast('Recovery key copied. Paste it somewhere safe, then clear your clipboard.'); }
       catch (e) { getSelection().selectAllChildren(codeEl); toast('Press Ctrl+C to copy the selected key.'); }
     });
-    const save = el('button', { type: 'button', className: 'btn' }, icon('folder'), 'Save to Smriti Backups');
+    const save = el('button', { type: 'button', className: 'btn' }, icon('folder'), 'Save To Smriti Backups');
     save.addEventListener('click', () => saveFile('smriti-recovery-key.txt', new Blob(['Smriti recovery key\n\n' + code + '\n\nKeep this private. It unlocks your profiles if you forget your password.\n'], { type: 'text/plain' })));
     const ack = el('input', { type: 'checkbox' });
     const cont = el('button', { type: 'button', className: 'btn primary', textContent: 'Continue', disabled: true });
     ack.addEventListener('change', () => { cont.disabled = !ack.checked; });
     cont.addEventListener('click', () => { codeEl.textContent = ''; boot(); });
-    gate(firstTime ? 'Save your recovery key' : 'Your new recovery key',
+    gate(firstTime ? 'Save Your Recovery Key' : 'Your New Recovery Key',
       'If you forget your password, this key is the only way back in. Store it offline, such as on paper or in a password manager. ' +
       (firstTime ? 'It is shown only once.' : 'Your previous recovery key no longer works.'),
       codeEl, el('div', { className: 'bar flush' }, copy, save),
-      el('label', { className: 'ack' }, ack, el('span', { textContent: 'I have saved my recovery key somewhere safe' })),
+      el('label', { className: 'ack' }, ack, el('span', { textContent: 'I Have Saved My Recovery Key Somewhere Safe' })),
       el('div', { className: 'bar flush' }, cont));
   }
 
@@ -201,17 +201,17 @@
       catch (e) { screen = 'unlock'; a.input.select(); throw e; }
       finally { go.textContent = 'Unlock'; }
     });
-    const forgot = el('button', { type: 'button', className: 'link-btn', textContent: 'Forgot password? Use your recovery key' });
+    const forgot = el('button', { type: 'button', className: 'text-btn', textContent: 'Forgot Password? Use Your Recovery Key' });
     forgot.addEventListener('click', showRecover);
     form.append(a.node, err, el('div', { className: 'bar flush' }, go, forgot));
-    gate('Smriti is locked', 'Enter your password to view and edit your profiles.', form);
+    gate('Smriti Is Locked', 'Enter your password to view and edit your profiles.', form);
     screen = 'unlock';
   }
 
   function showRecover() {
     const k = el('input', { type: 'text', autocomplete: 'off', spellcheck: false, placeholder: 'XXXX-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX-XXXX' });
-    const a = pwField('New password', 'new-password'), b = pwField('Confirm new password', 'new-password');
-    const go = el('button', { type: 'submit', className: 'btn primary', textContent: 'Set new password' });
+    const a = pwField('New Password', 'new-password'), b = pwField('Confirm New Password', 'new-password');
+    const go = el('button', { type: 'submit', className: 'btn primary', textContent: 'Set New Password' });
     const { form, err } = formOf(go, async () => {
       if (a.input.value !== b.input.value) throw new Error('The passwords do not match.');
       await FFVault.recover(k.value, a.input.value);
@@ -219,12 +219,12 @@
       await boot();
       toast('Password changed. Your recovery key still works.');
     });
-    const back = el('button', { type: 'button', className: 'link-btn', textContent: 'Back to unlock' });
+    const back = el('button', { type: 'button', className: 'text-btn', textContent: 'Back To Unlock' });
     back.addEventListener('click', showUnlock);
-    const wipe = el('button', { type: 'button', className: 'btn danger' }, icon('trash'), 'Erase everything and start over');
+    const wipe = el('button', { type: 'button', className: 'btn danger' }, icon('trash'), 'Erase Everything And Start Over');
     wipe.addEventListener('click', eraseAll);
-    form.append(el('label', { className: 'field' }, el('span', { textContent: 'Recovery key' }), k), a.node, b.node, err, el('div', { className: 'bar flush' }, go, back));
-    gate('Reset your password', 'Enter the recovery key you saved when you set up Smriti, then choose a new password.', form,
+    form.append(el('label', { className: 'field' }, el('span', { textContent: 'Recovery Key' }), k), a.node, b.node, err, el('div', { className: 'bar flush' }, go, back));
+    gate('Reset Your Password', 'Enter the recovery key you saved when you set up Smriti, then choose a new password.', form,
       el('div', { className: 'gate-danger' }, el('p', { className: 'muted', textContent: 'Lost the recovery key too? Your data cannot be decrypted by anyone. You can only erase it and start again.' }), wipe));
   }
 
@@ -254,7 +254,7 @@
       const b = el('button', { type: 'button', className: 'rail-item' },
         el('span', { className: 'monogram small', textContent: monogram(p.name) }),
         el('span', { className: 'rail-text' },
-          el('span', { className: 'rail-name', textContent: p.name || 'Unnamed profile' }),
+          el('span', { className: 'rail-name', textContent: p.name || 'Unnamed Profile' }),
           el('span', { className: 'rail-sub', textContent: p.id === state.activeId ? 'Default' : summary(p) })));
       if (on) b.setAttribute('aria-current', 'true');
       b.addEventListener('click', () => { selectedId = p.id; view = 'profile'; renderAll(); focusCurrent(); });
@@ -271,17 +271,17 @@
     const p = current();
 
     const nameInput = el('input', { type: 'text', value: p.name, maxLength: 60, className: 'name-input', spellcheck: false });
-    nameInput.setAttribute('aria-label', 'Profile name');
+    nameInput.setAttribute('aria-label', 'Profile Name');
     nameInput.addEventListener('input', () => { p.name = nameInput.value; renderSide(); queueSave(); });
     const isDefault = p.id === state.activeId;
-    const defBtn = el('button', { type: 'button', className: 'btn', textContent: isDefault ? 'Default profile' : 'Make default' });
+    const defBtn = el('button', { type: 'button', className: 'btn', textContent: isDefault ? 'Default Profile' : 'Make Default' });
     defBtn.disabled = isDefault;
     defBtn.addEventListener('click', () => { state.activeId = p.id; renderAll(); focusName(); queueSave(); });
     root.appendChild(el('header', { className: 'name-row' }, nameInput, defBtn));
 
     root.appendChild(el('p', { className: 'notice', textContent: 'Encrypted with your password and never sent anywhere. Do not store passwords, card numbers or government ID numbers here. Smriti refuses to fill those fields, even if you add a rule for them.' }));
 
-    ['Personal', 'Work and web', 'Address'].forEach((g) => {
+    ['Personal', 'Work And Web', 'Address'].forEach((g) => {
       const grid = el('div', { className: 'grid' });
       FF.FIELDS.filter((f) => f.group === g).forEach((f) => {
         const input = el('input', { type: f.type || 'text', value: p.values[f.key] || '', maxLength: 500, autocomplete: 'off', spellcheck: false });
@@ -302,14 +302,14 @@
       rules.textContent = '';
       if (!p.custom.length) rules.appendChild(el('p', { className: 'muted', textContent: 'Add a rule when a form uses a label Smriti does not recognise.' }));
       p.custom.forEach((r, i) => {
-        const m = el('input', { type: 'text', value: r.match, placeholder: 'Field text, e.g. notice period, expected ctc', maxLength: 120, spellcheck: false });
-        const v = el('input', { type: 'text', value: r.value, placeholder: 'Value to fill', maxLength: 500, autocomplete: 'off', spellcheck: false });
-        m.setAttribute('aria-label', 'Match words'); v.setAttribute('aria-label', 'Value');
+        const m = el('input', { type: 'text', value: r.match, placeholder: 'Field Text, e.g. notice period, expected ctc', maxLength: 120, spellcheck: false });
+        const v = el('input', { type: 'text', value: r.value, placeholder: 'Value To Fill', maxLength: 500, autocomplete: 'off', spellcheck: false });
+        m.setAttribute('aria-label', 'Match Words'); v.setAttribute('aria-label', 'Value');
         m.addEventListener('input', () => { r.match = m.value; queueSave(); });
         v.addEventListener('input', () => { r.value = v.value; queueSave(); });
         const del = el('button', { type: 'button', className: 'btn icon-only' }, icon('x'));
-        del.setAttribute('aria-label', 'Remove rule');
-        del.title = 'Remove rule';
+        del.setAttribute('aria-label', 'Remove Rule');
+        del.title = 'Remove Rule';
         del.addEventListener('click', () => {
           p.custom.splice(i, 1); drawRules(); renderSide(); queueSave();
           const left = rules.querySelectorAll('.rule');
@@ -317,7 +317,7 @@
         });
         rules.appendChild(el('div', { className: 'rule' }, m, v, del));
       });
-      const add = el('button', { type: 'button', className: 'btn' }, icon('plus'), 'Add custom rule');
+      const add = el('button', { type: 'button', className: 'btn' }, icon('plus'), 'Add Custom Rule');
       add.disabled = p.custom.length >= MAX_RULES;
       add.addEventListener('click', () => {
         if (p.custom.length < MAX_RULES) { p.custom.push({ match: '', value: '' }); drawRules(); rules.querySelector('.rule:last-of-type input').focus(); queueSave(); }
@@ -327,22 +327,22 @@
     drawRules();
     root.appendChild(el('section', { className: 'group' },
       el('div', {},
-        el('h2', { textContent: 'Custom rules' })),
+        el('h2', { textContent: 'Custom Rules' })),
       el('div', {},
         el('p', { className: 'muted lead', textContent: 'Fill any field whose label, placeholder or name contains these words. Separate alternatives with commas. Custom rules win over built-in matching.' }),
         rules)));
 
-    const dup = el('button', { type: 'button', className: 'btn' }, icon('copy'), 'Duplicate profile');
+    const dup = el('button', { type: 'button', className: 'btn' }, icon('copy'), 'Duplicate Profile');
     dup.disabled = state.profiles.length >= MAX_PROFILES;
     dup.addEventListener('click', () => {
       if (state.profiles.length >= MAX_PROFILES) return;
-      const c = JSON.parse(JSON.stringify(p)); c.id = FF.uid(); c.name = p.name.slice(0, 55) + ' copy';
+      const c = JSON.parse(JSON.stringify(p)); c.id = FF.uid(); c.name = p.name.slice(0, 55) + ' Copy';
       state.profiles.push(c); selectedId = c.id; renderAll(); focusName(); queueSave();
     });
-    const del = el('button', { type: 'button', className: 'btn danger' }, icon('trash'), 'Delete profile');
+    const del = el('button', { type: 'button', className: 'btn danger' }, icon('trash'), 'Delete Profile');
     del.disabled = state.profiles.length < 2;
     del.addEventListener('click', async () => {
-      if (!await ask({ title: 'Delete "' + p.name + '"?', body: 'Its details and custom rules are removed from this device. This cannot be undone.', ok: 'Delete profile', danger: true })) return;
+      if (!await ask({ title: 'Delete "' + p.name + '"?', body: 'Its details and custom rules are removed from this device. This cannot be undone.', ok: 'Delete Profile', danger: true })) return;
       state.profiles = state.profiles.filter((x) => x.id !== p.id);
       if (state.activeId === p.id) state.activeId = state.profiles[0].id;
       selectedId = state.activeId; renderAll(); focusName(); queueSave();
@@ -351,10 +351,10 @@
   }
 
   /* ---------- settings and backup ---------- */
-  const LOCK_LABELS = { 5: 'After 5 minutes without use', 15: 'After 15 minutes without use', 60: 'After 1 hour without use', session: 'When Chrome closes', fill: 'After every fill' };
+  const LOCK_LABELS = { 5: 'After 5 Minutes Without Use', 15: 'After 15 Minutes Without Use', 60: 'After 1 Hour Without Use', session: 'When Chrome Closes', fill: 'After Every Fill' };
 
   function renderSettings(root) {
-    root.appendChild(el('header', { className: 'name-row' }, el('h1', { textContent: 'Settings and backup' })));
+    root.appendChild(el('header', { className: 'name-row' }, el('h1', { textContent: 'Settings And Backup' })));
 
     const toggle = (key, title, desc) => {
       const c = el('input', { type: 'checkbox', className: 'switch', checked: state.settings[key] });
@@ -362,21 +362,21 @@
       return el('label', { className: 'toggle' }, el('span', { className: 'toggle-text' }, el('strong', { textContent: title }), el('span', { textContent: desc })), c);
     };
     root.appendChild(el('section', { className: 'group' }, el('h2', { textContent: 'Filling' }), el('div', { className: 'stack' },
-      toggle('overwrite', 'Replace existing text', 'Overwrite fields that already have a value. When off, those fields are left alone.'),
-      toggle('allFrames', 'Fill inside iframes', 'Include visible frames from the same site as the page.'),
-      toggle('blockInsecure', 'Refuse http:// pages', 'Anything typed on an unencrypted page can be read in transit. Localhost is exempt.'))));
+      toggle('overwrite', 'Replace Existing Text', 'Overwrite fields that already have a value. When off, those fields are left alone.'),
+      toggle('allFrames', 'Fill Inside Iframes', 'Include visible frames from the same site as the page.'),
+      toggle('blockInsecure', 'Refuse http:// Pages', 'Anything typed on an unencrypted page can be read in transit. Localhost is exempt.'))));
 
     // security
     const lockSel = el('select', { id: 'lockAfter' }, ...FFVault.LOCKS.map((v) => el('option', { value: v, textContent: LOCK_LABELS[v] })));
     FFVault.getLock().then((v) => { lockSel.value = v; });
     lockSel.addEventListener('change', async () => { await FFVault.setLock(lockSel.value); toast('Lock setting saved.'); });
-    const lockNow = el('button', { type: 'button', className: 'btn' }, icon('lock'), 'Lock now');
+    const lockNow = el('button', { type: 'button', className: 'btn' }, icon('lock'), 'Lock Now');
     lockNow.addEventListener('click', async () => { await saveNow().catch(() => {}); await FFVault.lockNow(); boot(); });
-    const changePw = el('button', { type: 'button', className: 'btn', textContent: 'Change password' });
+    const changePw = el('button', { type: 'button', className: 'btn', textContent: 'Change Password' });
     changePw.addEventListener('click', changePassword);
-    const newKey = el('button', { type: 'button', className: 'btn', textContent: 'New recovery key' });
+    const newKey = el('button', { type: 'button', className: 'btn', textContent: 'New Recovery Key' });
     newKey.addEventListener('click', async () => {
-      if (!await ask({ title: 'Create a new recovery key?', body: 'Your current recovery key stops working. Save the new one before you leave the next screen.', ok: 'Create new key' })) return;
+      if (!await ask({ title: 'Create A New Recovery Key?', body: 'Your current recovery key stops working. Save the new one before you leave the next screen.', ok: 'Create New Key' })) return;
       showRecoveryKey(await FFVault.newRecoveryCode(), false);
     });
     root.appendChild(el('section', { className: 'group' }, el('h2', { textContent: 'Security' }), el('div', { className: 'stack' },
@@ -385,7 +385,7 @@
       el('div', { className: 'bar flush' }, lockNow, changePw, newKey))));
 
     const shortcutRow = el('div', { className: 'stack' });
-    const change = el('button', { type: 'button', className: 'btn', textContent: 'Change shortcut' });
+    const change = el('button', { type: 'button', className: 'btn', textContent: 'Change Shortcut' });
     change.addEventListener('click', () => chrome.tabs.create({ url: 'chrome://extensions/shortcuts' }));
     const keys = el('p', { className: 'muted', textContent: 'Fills the active tab with your default profile.' });
     chrome.commands.getAll((cmds) => {
@@ -394,15 +394,15 @@
       else keys.textContent = 'No shortcut is set. Chrome skips the default when another extension already uses it.';
     });
     shortcutRow.append(keys, el('div', { className: 'bar flush' }, change));
-    root.appendChild(el('section', { className: 'group' }, el('h2', { textContent: 'Keyboard shortcut' }), shortcutRow));
+    root.appendChild(el('section', { className: 'group' }, el('h2', { textContent: 'Keyboard Shortcut' }), shortcutRow));
 
-    const ex = el('button', { type: 'button', className: 'btn' }, icon('lock'), 'Export encrypted backup');
-    const im = el('button', { type: 'button', className: 'btn', textContent: 'Import backup' });
+    const ex = el('button', { type: 'button', className: 'btn' }, icon('lock'), 'Export Encrypted Backup');
+    const im = el('button', { type: 'button', className: 'btn', textContent: 'Import Backup' });
     ex.addEventListener('click', exportBackup);
     im.addEventListener('click', () => $('importFile').click());
-    const folderName = el('strong', { id: 'backupFolder', textContent: 'Not chosen yet' });
+    const folderName = el('strong', { id: 'backupFolder', textContent: 'Not Chosen Yet' });
     folderLabel().then((n) => { if (n) folderName.textContent = n; });
-    const pick = el('button', { type: 'button', className: 'btn' }, icon('folder'), 'Choose folder');
+    const pick = el('button', { type: 'button', className: 'btn' }, icon('folder'), 'Choose Folder');
     pick.addEventListener('click', async () => {
       try { const d = await chooseFolder(); folderName.textContent = d.name; toast('Backups will be saved to ' + d.name + '.'); }
       catch (e) { if (e.name !== 'AbortError') toast('Could not use that folder: ' + e.message, true); }
@@ -413,7 +413,7 @@
       el('small', { className: 'muted', textContent: 'Backups and recovery keys are saved here. Choose the "Smriti Backups" folder that came with Smriti, or any folder you like.' }),
       el('div', { className: 'bar flush' }, ex, im, pick))));
 
-    const wipe = el('button', { type: 'button', className: 'btn danger' }, icon('trash'), 'Erase all data');
+    const wipe = el('button', { type: 'button', className: 'btn danger' }, icon('trash'), 'Erase All Data');
     wipe.addEventListener('click', eraseAll);
     root.appendChild(el('section', { className: 'group' }, el('h2', { textContent: 'Erase' }), el('div', { className: 'stack' },
       el('p', { className: 'muted', textContent: 'Removes every profile, setting and your password from this browser. Uninstalling the extension does the same.' }),
@@ -422,9 +422,9 @@
 
   async function changePassword() {
     const done = await ask({
-      title: 'Change password', ok: 'Change password',
+      title: 'Change Password', ok: 'Change Password',
       body: 'Backups you already exported still open with the password they were made with.',
-      fields: [{ label: 'Current password', autocomplete: 'current-password' }, { label: 'New password', autocomplete: 'new-password' }, { label: 'Confirm new password', autocomplete: 'new-password' }],
+      fields: [{ label: 'Current Password', autocomplete: 'current-password' }, { label: 'New Password', autocomplete: 'new-password' }, { label: 'Confirm New Password', autocomplete: 'new-password' }],
       check: async ([cur, next, again]) => {
         if (next !== again) throw new Error('The new passwords do not match.');
         await FFVault.changePassword(cur, next);
@@ -509,7 +509,7 @@
     }
     await saveNow().catch(() => {});
     const text = await ask({
-      title: 'Export encrypted backup', ok: 'Export',
+      title: 'Export Encrypted Backup', ok: 'Export',
       body: 'Enter your password. The backup opens only with this password, even if you change it later.',
       fields: [{ label: 'Password', autocomplete: 'current-password' }],
       check: ([pw]) => FFVault.exportBackup(pw),
@@ -530,21 +530,21 @@
         const text = await f.text();
         let obj = null; try { obj = JSON.parse(text); } catch (x) { /* fromJson reports it */ }
         if (FFVault.isBackup(obj)) {
-          const raw = await ask({ title: 'Open encrypted backup', ok: 'Open', body: 'Enter the password this backup was exported with.',
-            fields: [{ label: 'Backup password', autocomplete: 'off' }], check: ([pw]) => FFVault.openBackup(obj, pw) });
+          const raw = await ask({ title: 'Open Encrypted Backup', ok: 'Open', body: 'Enter the password this backup was exported with.',
+            fields: [{ label: 'Backup Password', autocomplete: 'off' }], check: ([pw]) => FFVault.openBackup(obj, pw) });
           if (!raw) return;
           imported = FF.fromJson(JSON.stringify(raw));
         } else imported = FF.fromJson(text);
       }
       const n = imported.profiles.length;
-      if (!await ask({ title: 'Replace all current profiles?', body: 'Your current profiles and settings are replaced by ' + FFUI.plural(n, 'imported profile') + '. This cannot be undone.', ok: 'Replace profiles', danger: true })) return;
+      if (!await ask({ title: 'Replace All Current Profiles?', body: 'Your current profiles and settings are replaced by ' + FFUI.plural(n, 'imported profile') + '. This cannot be undone.', ok: 'Replace Profiles', danger: true })) return;
       state = imported; selectedId = state.activeId; view = 'profile'; renderAll();
       await saveNow();
       toast('Imported ' + FFUI.plural(n, 'profile') + '.' + (/\.(json|xlsx)$/i.test(f.name) ? ' Delete the unencrypted file you imported from.' : ''));
     } catch (err) { if (!(err instanceof FFVault.LockedError)) toast('Could not import this file: ' + (err && err.message ? err.message : 'unreadable'), true); }
   });
   async function eraseAll() {
-    if (!await ask({ title: 'Erase all data?', body: 'Every profile, setting and your password are removed from this browser. This cannot be undone.', ok: 'Erase all data', danger: true })) return;
+    if (!await ask({ title: 'Erase All Data?', body: 'Every profile, setting and your password are removed from this browser. This cannot be undone.', ok: 'Erase All Data', danger: true })) return;
     clearTimeout(timer); timer = null; // a pending save must not write the erased data back
     state = null;
     await FFVault.erase();
@@ -562,7 +562,7 @@
   const heart = icon('heart'); heart.classList.add('heart'); $('railHeart').replaceWith(heart);
   $('addProfile').addEventListener('click', () => {
     if (state.profiles.length >= MAX_PROFILES) return;
-    const p = { id: FF.uid(), name: 'New profile', values: {}, custom: [] };
+    const p = { id: FF.uid(), name: 'New Profile', values: {}, custom: [] };
     state.profiles.push(p); selectedId = p.id; view = 'profile'; renderAll(); queueSave();
     const n = document.querySelector('.name-input'); n.focus(); n.select();
   });

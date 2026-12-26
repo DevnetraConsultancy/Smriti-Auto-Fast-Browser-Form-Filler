@@ -62,7 +62,7 @@ Labels, placeholders and hints, in React, Vue and Angular pages, dropdowns and d
 
 | | Feature | What it means |
 | --- | --- | --- |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/zap.svg"><img src="docs/icons/light/zap.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **One click or shortcut** | **Fill this page** or **Alt+Shift+F**. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/zap.svg"><img src="docs/icons/light/zap.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **One click or shortcut** | **Fill This Page** or **Alt+Shift+F**. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/scan-text.svg"><img src="docs/icons/light/scan-text.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Reads real forms** | Labels, placeholders, autocomplete hints. Works with React, Vue, Angular, dropdowns, date pickers, shadow DOM. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/users.svg"><img src="docs/icons/light/users.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Up to 20 profiles** | Personal, Work, Family. Switch in one tap. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/target.svg"><img src="docs/icons/light/target.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Custom rules** | Teach it odd fields. *Example: "notice period" → "30 days".* |
@@ -70,7 +70,7 @@ Labels, placeholders and hints, in React, Vue and Angular pages, dropdowns and d
 | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/timer.svg"><img src="docs/icons/light/timer.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Auto-lock** | After 5, 15 or 60 minutes, on Chrome close, or after every fill. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/key-round.svg"><img src="docs/icons/light/key-round.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Recovery key** | Forgot your password? The key gets you back in. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/hard-drive.svg"><img src="docs/icons/light/hard-drive.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Encrypted backups** | `.smriti` files, readable only with your password. |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/sun-moon.svg"><img src="docs/icons/light/sun-moon.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Light and dark** | Passport-inspired design. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/sun-moon.svg"><img src="docs/icons/light/sun-moon.svg" width="16" height="16" align="absmiddle" alt=""></picture> | **Blue and white** | The popup is always blue and pure white. The profile editor also follows your dark mode. |
 
 <p align="center">
   <img src="docs/screenshots/profiles.png" alt="Profile editor" width="49%">
@@ -97,7 +97,7 @@ In the picture at the top, the **Create password** field was left empty on purpo
 - No account. No analytics. No ads.
 
 <p align="center">
-  <img src="docs/screenshots/settings.png" alt="Settings and backup" width="80%">
+  <img src="docs/screenshots/settings.png" alt="Settings And Backup" width="80%">
 </p>
 
 ## Install
@@ -108,7 +108,7 @@ In the picture at the top, the **Create password** field was left empty on purpo
 4. Pin Smriti from the puzzle-piece menu.
 5. Set a password and save your recovery key.
 
-Then open any form and click **Fill this page**.
+Then open any form and click **Fill This Page**.
 
 > [!TIP]
 > Keep the folder in place after loading. Chrome runs the extension from it.
