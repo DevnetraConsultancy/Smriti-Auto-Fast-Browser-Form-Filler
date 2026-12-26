@@ -21,11 +21,11 @@
 [![Stars](https://img.shields.io/github/stars/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler?style=flat-square&color=c9a24b)](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/stargazers)
 
 [**Download**](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.2.zip) &nbsp;·&nbsp;
-[Features](#features) &nbsp;·&nbsp;
-[Safety](#built-to-say-no) &nbsp;·&nbsp;
-[Install](#install) &nbsp;·&nbsp;
-[Privacy](#privacy) &nbsp;·&nbsp;
-[FAQ](#faq)
+[Features](#-features) &nbsp;·&nbsp;
+[Safety](#-built-to-say-no) &nbsp;·&nbsp;
+[Install](#-install) &nbsp;·&nbsp;
+[Privacy](#-privacy) &nbsp;·&nbsp;
+[FAQ](#-faq)
 
 <br>
 
@@ -58,7 +58,7 @@ Labels, placeholders and hints, in React, Vue and Angular pages, dropdowns and d
 </tr>
 </table>
 
-## Features
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/list-checks.svg"><img src="docs/icons/light/list-checks.svg" width="20" height="20" align="absmiddle" alt=""></picture> Features
 
 | | Feature | What it means |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ Labels, placeholders and hints, in React, Vue and Angular pages, dropdowns and d
   <img src="docs/screenshots/profiles-dark.png" alt="Profile editor in dark mode" width="49%">
 </p>
 
-## Built to Say No
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/shield.svg"><img src="docs/icons/light/shield.svg" width="20" height="20" align="absmiddle" alt=""></picture> Built to Say No
 
 | Smriti never... | Why |
 | --- | --- |
@@ -90,7 +90,7 @@ Labels, placeholders and hints, in React, Vue and Angular pages, dropdowns and d
 
 In the picture at the top, the **Create password** field was left empty on purpose.
 
-## Privacy
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/shield-check.svg"><img src="docs/icons/light/shield-check.svg" width="20" height="20" align="absmiddle" alt=""></picture> Privacy
 
 - Runs **only** when you click, and **only** on the tab in front of you.
 - No "read all websites" or browsing-history permission. Only `storage`, `activeTab`, `scripting`, `alarms`.
@@ -101,7 +101,7 @@ In the picture at the top, the **Create password** field was left empty on purpo
   <img src="docs/screenshots/settings.png" alt="Settings And Backup" width="80%">
 </p>
 
-## Install
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/download.svg"><img src="docs/icons/light/download.svg" width="20" height="20" align="absmiddle" alt=""></picture> Install
 
 1. [Download the ZIP](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.2.zip) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
@@ -118,7 +118,7 @@ Then open any form and click **Fill This Page**.
   <img src="docs/screenshots/popup-locked.png" alt="Locked popup" width="260">
 </p>
 
-### Verify your download
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/badge-check.svg"><img src="docs/icons/light/badge-check.svg" width="20" height="20" align="absmiddle" alt=""></picture> Verify Your Download
 
 | File | SHA-256 |
 | --- | --- |
@@ -128,7 +128,7 @@ Then open any form and click **Fill This Page**.
 Get-FileHash .\Smriti-v2.4.2.zip
 ```
 
-## FAQ
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/circle-question-mark.svg"><img src="docs/icons/light/circle-question-mark.svg" width="20" height="20" align="absmiddle" alt=""></picture> FAQ
 
 <details>
 <summary><b>I forgot my password. What now?</b></summary>
@@ -150,7 +150,7 @@ Get-FileHash .\Smriti-v2.4.2.zip
 <br>Chrome 111 or later, and Chromium browsers such as Edge and Brave.
 </details>
 
-## For Developers
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/code.svg"><img src="docs/icons/light/code.svg" width="20" height="20" align="absmiddle" alt=""></picture> For Developers
 
 | File | Purpose |
 | --- | --- |
@@ -165,7 +165,7 @@ Get-FileHash .\Smriti-v2.4.2.zip
 
 No build step. Load the folder unpacked.
 
-## About
+## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/building-2.svg"><img src="docs/icons/light/building-2.svg" width="20" height="20" align="absmiddle" alt=""></picture> About
 
 <table>
   <tr>
@@ -177,13 +177,12 @@ No build step. Load the folder unpacked.
     </td>
     <td valign="middle">
       <strong>Devnetra Consultancy</strong> designs and builds thoughtful, privacy-first software.<br>
-      Smriti answers a simple question: why should a form filler need your data on someone else’s server?<br><br>
-      <a href="https://devnetra.in/connect?product=Smriti"><img src="docs/connect.svg" alt="Connect With Us" height="52"></a>
+      Smriti answers a simple question: why should a form filler need your data on someone else’s server?
     </td>
   </tr>
 </table>
 
-### More from Devnetra
+### <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/layout-grid.svg"><img src="docs/icons/light/layout-grid.svg" width="20" height="20" align="absmiddle" alt=""></picture> More from Devnetra
 
 <table>
 <tr><th colspan="3" align="left"><br>Web Apps</th></tr>
@@ -243,6 +242,10 @@ See them all at [devnetra.in/products](https://devnetra.in/products).
 <br>
 
 If Smriti saves you time, star the repository and tell a friend who fills in a lot of forms.
+
+<a href="https://devnetra.in/connect?product=Smriti"><img src="docs/connect.svg" alt="Connect with Us" height="52"></a>
+
+<br><br>
 
 <sub>© 2026 Devnetra Consultancy · All rights reserved · Proprietary software, see <a href="LICENSE.txt">LICENSE.txt</a> · Icons by <a href="https://lucide.dev">Lucide</a>, under the <a href="docs/icons/LICENSE.txt">ISC License</a></sub>
 

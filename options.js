@@ -154,17 +154,17 @@
 
   async function showSetup(legacy) {
     const a = pwField('Password', 'new-password'), b = pwField('Confirm Password', 'new-password');
-    const go = el('button', { type: 'submit', className: 'btn primary', textContent: 'Encrypt And Continue' });
+    const go = el('button', { type: 'submit', className: 'btn primary', textContent: 'Encrypt and Continue' });
     const { form, err } = formOf(go, async () => {
       if (a.input.value !== b.input.value) throw new Error('The passwords do not match.');
       FFVault.checkPassword(a.input.value);
       go.textContent = 'Encrypting';
       const initial = legacy ? await FF.legacyState() : FF.defaultState();
       try { showRecoveryKey(await FFVault.setup(a.input.value, initial), true); }
-      finally { go.textContent = 'Encrypt And Continue'; a.input.value = ''; b.input.value = ''; }
+      finally { go.textContent = 'Encrypt and Continue'; a.input.value = ''; b.input.value = ''; }
     });
     form.append(a.node, b.node, el('small', { className: 'muted', textContent: 'At least 8 characters. A phrase of four or more random words is easy to remember and hard to guess.' }), err, el('div', { className: 'bar flush' }, go));
-    gate('Protect Your Profiles With A Password',
+    gate('Protect Your Profiles with a Password',
       (legacy ? 'Your existing profiles will be encrypted and the unencrypted copy removed. ' : '') +
       'Your details are encrypted with AES-256 using this password. It never leaves this device, and nobody can reset it for you.', form);
   }
@@ -178,7 +178,7 @@
       try { await navigator.clipboard.writeText(code); toast('Recovery key copied. Paste it somewhere safe, then clear your clipboard.'); }
       catch (e) { getSelection().selectAllChildren(codeEl); toast('Press Ctrl+C to copy the selected key.'); }
     });
-    const save = el('button', { type: 'button', className: 'btn' }, icon('folder'), 'Save To Smriti Backups');
+    const save = el('button', { type: 'button', className: 'btn' }, icon('folder'), 'Save to Smriti Backups');
     save.addEventListener('click', () => saveFile('smriti-recovery-key.txt', new Blob(['Smriti recovery key\n\n' + code + '\n\nKeep this private. It unlocks your profiles if you forget your password.\n'], { type: 'text/plain' })));
     const ack = el('input', { type: 'checkbox' });
     const cont = el('button', { type: 'button', className: 'btn primary', textContent: 'Continue', disabled: true });
@@ -219,9 +219,9 @@
       await boot();
       toast('Password changed. Your recovery key still works.');
     });
-    const back = el('button', { type: 'button', className: 'text-btn', textContent: 'Back To Unlock' });
+    const back = el('button', { type: 'button', className: 'text-btn', textContent: 'Back to Unlock' });
     back.addEventListener('click', showUnlock);
-    const wipe = el('button', { type: 'button', className: 'btn danger' }, icon('trash'), 'Erase Everything And Start Over');
+    const wipe = el('button', { type: 'button', className: 'btn danger' }, icon('trash'), 'Erase Everything and Start Over');
     wipe.addEventListener('click', eraseAll);
     form.append(el('label', { className: 'field' }, el('span', { textContent: 'Recovery Key' }), k), a.node, b.node, err, el('div', { className: 'bar flush' }, go, back));
     gate('Reset Your Password', 'Enter the recovery key you saved when you set up Smriti, then choose a new password.', form,
@@ -281,7 +281,7 @@
 
     root.appendChild(el('p', { className: 'notice', textContent: 'Encrypted with your password and never sent anywhere. Do not store passwords, card numbers or government ID numbers here. Smriti refuses to fill those fields, even if you add a rule for them.' }));
 
-    ['Personal', 'Work And Web', 'Address'].forEach((g) => {
+    ['Personal', 'Work and Web', 'Address'].forEach((g) => {
       const grid = el('div', { className: 'grid' });
       FF.FIELDS.filter((f) => f.group === g).forEach((f) => {
         const input = el('input', { type: f.type || 'text', value: p.values[f.key] || '', maxLength: 500, autocomplete: 'off', spellcheck: false });
@@ -303,7 +303,7 @@
       if (!p.custom.length) rules.appendChild(el('p', { className: 'muted', textContent: 'Add a rule when a form uses a label Smriti does not recognise.' }));
       p.custom.forEach((r, i) => {
         const m = el('input', { type: 'text', value: r.match, placeholder: 'Field Text, e.g. notice period, expected ctc', maxLength: 120, spellcheck: false });
-        const v = el('input', { type: 'text', value: r.value, placeholder: 'Value To Fill', maxLength: 500, autocomplete: 'off', spellcheck: false });
+        const v = el('input', { type: 'text', value: r.value, placeholder: 'Value to Fill', maxLength: 500, autocomplete: 'off', spellcheck: false });
         m.setAttribute('aria-label', 'Match Words'); v.setAttribute('aria-label', 'Value');
         m.addEventListener('input', () => { r.match = m.value; queueSave(); });
         v.addEventListener('input', () => { r.value = v.value; queueSave(); });
@@ -354,7 +354,7 @@
   const LOCK_LABELS = { 5: 'After 5 Minutes Without Use', 15: 'After 15 Minutes Without Use', 60: 'After 1 Hour Without Use', session: 'When Chrome Closes', fill: 'After Every Fill' };
 
   function renderSettings(root) {
-    root.appendChild(el('header', { className: 'name-row' }, el('h1', { textContent: 'Settings And Backup' })));
+    root.appendChild(el('header', { className: 'name-row' }, el('h1', { textContent: 'Settings and Backup' })));
 
     const toggle = (key, title, desc) => {
       const c = el('input', { type: 'checkbox', className: 'switch', checked: state.settings[key] });
@@ -376,7 +376,7 @@
     changePw.addEventListener('click', changePassword);
     const newKey = el('button', { type: 'button', className: 'btn', textContent: 'New Recovery Key' });
     newKey.addEventListener('click', async () => {
-      if (!await ask({ title: 'Create A New Recovery Key?', body: 'Your current recovery key stops working. Save the new one before you leave the next screen.', ok: 'Create New Key' })) return;
+      if (!await ask({ title: 'Create a New Recovery Key?', body: 'Your current recovery key stops working. Save the new one before you leave the next screen.', ok: 'Create New Key' })) return;
       showRecoveryKey(await FFVault.newRecoveryCode(), false);
     });
     root.appendChild(el('section', { className: 'group' }, el('h2', { textContent: 'Security' }), el('div', { className: 'stack' },
