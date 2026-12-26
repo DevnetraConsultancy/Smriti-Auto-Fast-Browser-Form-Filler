@@ -76,6 +76,8 @@ kbd { display: inline-block; padding: 1px 6px; font: inherit; font-size: 12px; c
 /* ---------- shared pieces ---------- */
 .brand { font-size: 14px; font-weight: 600; color: #fff; }
 .brand { display: inline-flex; align-items: center; gap: 8px; }
+/* Trimmed to the capital S, so the name centres on the logo in any system font. */
+.brand-name { display: block; text-box: trim-both cap alphabetic; }
 .brand .logo { width: 20px; height: 20px; flex: none; border-radius: 4px; }
 .rail .brand .logo { width: 30px; height: 30px; border-radius: 6px; }
 .monogram {
