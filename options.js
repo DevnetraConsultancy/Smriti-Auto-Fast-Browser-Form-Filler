@@ -558,8 +558,6 @@
   $('addProfile').prepend(icon('plus'));
   $('openSettings').prepend(icon('gear'));
   $('railNote').prepend(icon('lock'));
-  $('railMail').prepend(icon('mail'));
-  const heart = icon('heart'); heart.classList.add('heart'); $('railHeart').replaceWith(heart);
   $('addProfile').addEventListener('click', () => {
     if (state.profiles.length >= MAX_PROFILES) return;
     const p = { id: FF.uid(), name: 'New Profile', values: {}, custom: [] };

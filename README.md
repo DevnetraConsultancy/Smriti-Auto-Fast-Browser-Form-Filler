@@ -98,7 +98,7 @@ In the picture at the top, the **Create password** field was left empty on purpo
 - No account. No analytics. No ads.
 
 <p align="center">
-  <img src="docs/screenshots/settings.png" alt="Settings And Backup" width="80%">
+  <img src="docs/screenshots/settings.png" alt="Settings and Backup" width="80%">
 </p>
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/download.svg"><img src="docs/icons/light/download.svg" width="20" height="20" align="absmiddle" alt=""></picture> Install

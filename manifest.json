@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Smriti: Private Form Filler",
   "short_name": "Smriti",
-  "version": "2.4.2",
+  "version": "2.4.3",
   "description": "Fills forms from password-encrypted profiles stored only on this device. Runs only when you ask. No network access.",
   "minimum_chrome_version": "111",
   "permissions": ["storage", "activeTab", "scripting", "alarms"],

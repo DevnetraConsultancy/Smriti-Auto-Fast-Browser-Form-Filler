@@ -169,7 +169,11 @@ input[type=text]:focus-visible, input[type=password]:focus-visible, input[type=d
 
 .foot { display: flex; justify-content: space-between; align-items: center; padding: 0 14px; font-size: 12px; }
 .popup .text-btn { font-size: 12px; }
-.copyright { padding: 8px 14px 7px; text-align: center; font-size: 10.5px; line-height: 1.3; color: var(--muted); }
+.copyright { display: flex; align-items: center; justify-content: center; padding: 3px 14px 2px; font-size: 10.5px; line-height: 1.3; color: var(--muted); }
+.copyright a { display: flex; align-items: center; padding: 6px 6px 6px 0; border-radius: 4px; color: inherit; }
+.copyright a::before { content: ""; width: 1px; height: 11px; margin: 0 11px; background: currentColor; opacity: .35; }
+.copyright a:hover { color: var(--ink); }
+.copyright svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 .foot-right { display: inline-flex; align-items: center; gap: 12px; }
 .text-btn { padding: 0; font-size: 13px; font-weight: 500; color: var(--accent); background: none; border: 0; border-radius: 2px; }
 .text-btn:hover { color: var(--focus); }
@@ -212,13 +216,9 @@ input[type=text]:focus-visible, input[type=password]:focus-visible, input[type=d
 .rail-add:disabled { opacity: .5; }
 .rail-link { margin-top: 18px; }
 .rail-foot { display: grid; gap: 4px; margin-top: auto; padding: 18px 6px 0; font-size: 12px; color: var(--cover-muted); }
-.rail-credit { font-size: 11.5px; color: var(--cover-ink); white-space: nowrap; } /* the brand line never wraps */
-.rail-credit .heart { width: 12px; height: 12px; margin: 0 1px -1px; vertical-align: baseline; fill: #fff; stroke: #fff; }
-.rail-maker { font-weight: 500; color: #fff; }
-.rail-mail { display: inline-flex; align-items: center; gap: 6px; justify-self: start; max-width: 100%; color: inherit; text-decoration: none; border-radius: 3px; }
-.rail-mail:hover { color: var(--cover-ink); text-decoration: underline; text-underline-offset: 3px; }
-.rail-mail .icon { width: 13px; height: 13px; }
-.rail-note { display: flex; align-items: center; gap: 6px; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .16); }
+.rail-note { display: flex; align-items: center; gap: 6px; }
+.rail-foot .copyright { justify-content: flex-start; margin-top: 6px; padding: 6px 0 0; border-top: 1px solid rgba(255, 255, 255, .16); font-size: 11.5px; color: inherit; }
+.rail-foot .copyright a:hover { color: var(--cover-ink); }
 .rail-note .icon { width: 13px; height: 13px; }
 
 /* ---------- options: sheet ---------- */
