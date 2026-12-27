@@ -10,9 +10,9 @@
 
 <br>
 
-<a href="https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.2.zip"><img src="docs/button.svg" alt="Download Smriti" height="48"></a>
+<a href="https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.3.zip"><img src="docs/button.svg" alt="Download Smriti" height="48"></a>
 
-![version](https://img.shields.io/badge/version-2.4.2-1f3a8a?style=flat-square)
+![version](https://img.shields.io/badge/version-2.4.3-1f3a8a?style=flat-square)
 ![Manifest](https://img.shields.io/badge/Manifest-V3-1f3a8a?style=flat-square&logo=googlechrome&logoColor=white)
 ![Chrome](https://img.shields.io/badge/Chrome-111%2B-1f3a8a?style=flat-square)
 ![vault](https://img.shields.io/badge/vault-AES--256--GCM-c9a24b?style=flat-square)
@@ -20,7 +20,7 @@
 ![license](https://img.shields.io/badge/license-proprietary-555?style=flat-square)
 [![Stars](https://img.shields.io/github/stars/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler?style=flat-square&color=c9a24b)](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/stargazers)
 
-[**Download**](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.2.zip) &nbsp;·&nbsp;
+[**Download**](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.3.zip) &nbsp;·&nbsp;
 [Features](#-features) &nbsp;·&nbsp;
 [Safety](#-built-to-say-no) &nbsp;·&nbsp;
 [Install](#-install) &nbsp;·&nbsp;
@@ -103,7 +103,7 @@ In the picture at the top, the **Create password** field was left empty on purpo
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/download.svg"><img src="docs/icons/light/download.svg" width="20" height="20" align="absmiddle" alt=""></picture> Install
 
-1. [Download the ZIP](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.2.zip) and unzip it.
+1. [Download the ZIP](https://github.com/DevnetraConsultancy/Smriti-Auto-Fast-Browser-Form-Filler/releases/latest/download/Smriti-v2.4.3.zip) and unzip it.
 2. Open `chrome://extensions` and turn on **Developer mode** (top right).
 3. Click **Load unpacked** and select the unzipped `Smriti` folder.
 4. Pin Smriti from the puzzle-piece menu.
@@ -122,10 +122,10 @@ Then open any form and click **Fill This Page**.
 
 | File | SHA-256 |
 | --- | --- |
-| `Smriti-v2.4.2.zip` | `577a59d5a97e863c3d5ec501a626d16781c99ebb2b1f0c233bd7963863f0842b` |
+| `Smriti-v2.4.3.zip` | `cbd9de960e6d6a70a2d542f5178531a06189d0b073438753a7c0af3ff5c39cf1` |
 
 ```powershell
-Get-FileHash .\Smriti-v2.4.2.zip
+Get-FileHash .\Smriti-v2.4.3.zip
 ```
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="docs/icons/dark/circle-question-mark.svg"><img src="docs/icons/light/circle-question-mark.svg" width="20" height="20" align="absmiddle" alt=""></picture> FAQ
